@@ -1,0 +1,295 @@
+{
+  "algemeen": {
+    "cta_kennismaking": "Plan een kennismaking",
+    "cta_projecten": "Bekijk onze projecten",
+    "cta_alle_projecten": "Alle projecten",
+    "cta_bel": "Bel 0528 25 12 88",
+    "slogan": "Samen maken wij uw bouwproject tot een succes.",
+    "slogan_tekst": "Vertel ons wat u wilt bouwen of verbouwen. Wij denken graag in een vroeg stadium met u mee.",
+    "voet_tekst": "Kleinschalig bouwbedrijf uit Echten voor nieuwbouw, verbouw, onderhoud en utiliteitsbouw in Drenthe."
+  },
+  "home": {
+    "title": "Benning Bouw | Bouwbedrijf in Drenthe voor nieuwbouw en verbouw",
+    "description": "Laat uw woning of bedrijfspand bouwen of verbouwen door Benning Bouw uit Echten. Vast team, korte lijnen en BouwGarant-keurmerk. Bel 0528 25 12 88.",
+    "label": "Bouwbedrijf in Echten, Drenthe",
+    "h1": "Uw bouwbedrijf in Drenthe, van ontwerptafel tot sleuteloverdracht.",
+    "h1_accent": "sleuteloverdracht.",
+    "intro": "Bij uw nieuwbouw of verbouwing werkt u van het eerste gesprek tot de oplevering met hetzelfde vaste team uit Echten. Zo heeft u direct contact met de vakmensen die uw woning of bedrijfspand bouwen.",
+    "keurmerken_label": "Aangesloten bij",
+    "lint_label": "Gebouwd in",
+    "diensten_label": "Diensten",
+    "diensten_h2": "Wat mogen wij voor u bouwen?",
+    "diensten_intro": "Grote en kleine projecten en het dagelijks onderhoud, voor particulieren en voor bedrijven.",
+    "voorna_label": "Tijdens de bouw en na de oplevering",
+    "voorna_h2": "Zeegse, van bouwplaats tot opgeleverde woning",
+    "voorna_tekst": "Sleep de schuif heen en weer. Links staat de woning aan de Hoofdweg in Zeegse nog in het zand, met ons bouwbord voor de deur. Rechts dezelfde woning na de oplevering, met de tuin aangelegd.",
+    "voorna_links": "Tijdens de bouw",
+    "voorna_rechts": "Na de oplevering",
+    "voorna_cta": "Bekijk dit project",
+    "projecten_label": "Projecten",
+    "projecten_h2": "Gebouwd door Benning Bouw",
+    "projecten_intro": "Rietgedekte villa's, schuurwoningen, strakke woningen aan het water en bedrijfspanden. Een greep uit wat wij in Drenthe hebben opgeleverd.",
+    "werkwijze_label": "Werkwijze",
+    "werkwijze_h2": "Zo verloopt uw bouwproject",
+    "stappen": [
+      {
+        "titel": "Advies in een vroeg stadium",
+        "tekst": "U vertelt wat u wilt bouwen of verbouwen. Wij denken vanaf het begin mee over planning, materiaalkeuze en afwerking, zodat wij de beste constructieve oplossing voor u kunnen uitwerken."
+      },
+      {
+        "titel": "Ontwerp met de architect",
+        "tekst": "Uw wensen worden een maatwerkontwerp dat past bij uw budget. Wij onderhouden daarvoor nauw contact met de architect."
+      },
+      {
+        "titel": "Bouwen met het bouwteam",
+        "tekst": "U kijkt het hele traject mee terwijl een bouwteam van 10 specialisten het werk coördineert. Ieder heeft een eigen vakgebied en verschillende onderdelen lopen gelijktijdig. Daardoor verloopt de bouw sneller."
+      },
+      {
+        "titel": "Sleuteloverdracht en nazorg",
+        "tekst": "Na de sleuteloverdracht blijft hetzelfde bouwteam betrokken voor de nazorg. Wij zijn pas tevreden wanneer u dat ook bent."
+      }
+    ],
+    "team_label": "Over Benning Bouw",
+    "team_h2": "Kleinschalig, en dat is onze kracht",
+    "team_tekst": "U belt bij ons met de mensen die uw project kennen. Op de bouwplaats staat een vast, ervaren team uit Echten. Wij bouwen op traditionele wijze en volgens de laatste richtlijnen.",
+    "team_getal": "10",
+    "team_getal_tekst": "specialisten in het bouwteam, ieder met een eigen vakgebied",
+    "team_punten": [
+      "Persoonlijke aandacht",
+      "Korte lijnen, direct contact",
+      "Op maat gebouwd",
+      "Vast, ervaren team",
+      "Voor particulier en bedrijf",
+      "Strakke planning"
+    ],
+    "team_cta": "Meer over ons",
+    "keurmerken_h2": "Afspraken die vastliggen",
+    "keurmerken": [
+      {
+        "titel": "BouwGarant",
+        "tekst": "Het keurmerk verzekert u als opdrachtgever dat u krijgt wat er beloofd is en dat het werk voldoet aan strenge eisen en aan de wet- en regelgeving."
+      },
+      {
+        "titel": "Bouwend Nederland",
+        "tekst": "Wij zijn aangesloten bij de vereniging van bouw- en infrabedrijven. Zo blijven wij op de hoogte van de laatste ontwikkelingen in de bouw."
+      },
+      {
+        "titel": "Erkend leerbedrijf",
+        "tekst": "Wij leiden zelf vakmensen op."
+      }
+    ],
+    "faq_label": "Vragen",
+    "faq_h2": "Veelgestelde vragen",
+    "faq": [
+      {
+        "v": "Bouwt Benning Bouw alleen woningen?",
+        "a": "Nee. Naast woningen bouwen wij kantoren, bedrijfshallen en loodsen. Ook een bedrijfspand bouwen wij op maat en begeleiden wij van ontwerp tot oplevering."
+      },
+      {
+        "v": "Kan ik ook voor een kleine verbouwing bij u terecht?",
+        "a": "Ja. Wij plaatsen dakkapellen en erkers, vernieuwen badkamers, toiletten en (bij)keukens en doen het dagelijks onderhoud aan woningen en bedrijfspanden."
+      },
+      {
+        "v": "Moet ik zelf al een ontwerp of een architect hebben?",
+        "a": "Dat hoeft niet. U kunt bij ons terecht vanaf de ontwerptafel. Wij hebben nauw contact met de architect en zorgen dat het ontwerp past bij uw wensen en uw budget."
+      },
+      {
+        "v": "Wat heb ik aan het BouwGarant-keurmerk?",
+        "a": "Het keurmerk verzekert u als opdrachtgever dat u krijgt wat er beloofd is en dat het werk voldoet aan strenge eisen en aan de wet- en regelgeving."
+      },
+      {
+        "v": "Kan een pand in gebruik blijven tijdens een renovatie?",
+        "a": "Ja. Bij onderhoud en renovatie van woningcomplexen, kantoren en bedrijfsgebouwen zijn panden vaak bewoond of in gebruik. Daar stemmen wij onze aanpak op af."
+      },
+      {
+        "v": "In welke plaatsen heeft Benning Bouw gebouwd?",
+        "a": "Onder meer in Echten, Hoogeveen, Zuidwolde, Beilen, Ruinen, Ansen, Uffelte, Pesse, Witteveen, Borger en Zeegse. Op de projectenpagina staat bij elk project waar het is gebouwd."
+      }
+    ],
+    "h1_voorna_links": "Van ontwerptafel",
+    "h1_voorna_rechts": "tot sleuteloverdracht."
+  },
+  "contact": {
+    "title": "Contact | Benning Bouw in Echten",
+    "description": "Neem contact op met Benning Bouw in Echten. Bel 0528 25 12 88, mail naar info@benning-bouw.nl of vul het formulier in.",
+    "label": "Contact",
+    "h1": "Vertel ons wat u wilt bouwen",
+    "h2": "Vertel ons wat u wilt bouwen",
+    "tekst": "Bel, mail of vul het formulier in. Wij nemen contact met u op om uw plannen door te spreken.",
+    "formulier_kop": "Stuur ons een bericht",
+    "veld_naam": "Naam",
+    "veld_telefoon": "Telefoonnummer",
+    "veld_email": "E-mailadres",
+    "veld_plaats": "Postcode en plaats",
+    "veld_soort": "Waar gaat het om?",
+    "soorten": [
+      "Nieuwbouw",
+      "Verbouw",
+      "Onderhoud",
+      "Bedrijfspand"
+    ],
+    "veld_bericht": "Uw bericht",
+    "knop": "Verstuur uw bericht",
+    "bellen": "Bellen",
+    "mailen": "Mailen",
+    "adres": "Adres",
+    "route": "Plan uw route"
+  },
+  "diensten": {
+    "nieuwbouw": {
+      "naam": "Nieuwbouw",
+      "kort": "Een woning of bedrijfspand naar uw ontwerp. Wij werken nauw samen met de architect en houden rekening met uw budget.",
+      "title": "Nieuwbouw woning of bedrijfspand in Drenthe | Benning Bouw",
+      "description": "Benning Bouw begeleidt de nieuwbouw van uw woning of bedrijfspand van ontwerptafel tot sleuteloverdracht. Maatwerk, in nauw contact met de architect.",
+      "h1": "Nieuwbouw van uw woning of bedrijfspand in Drenthe",
+      "lead": "Bij de nieuwbouw van een woning of bedrijfspand begeleiden wij u van ontwerptafel tot sleuteloverdracht.",
+      "blokken": [
+        {
+          "kop": "Een ontwerp dat past bij uw wensen en uw budget",
+          "tekst": "Tijdens de ontwerpfase vertrouwt u op ons nauwe contact met de architect en op onze ervaring met traditionele bouw, moderne technieken en materialen. Uw wensen vertalen wij naar een maatwerkontwerp dat rekening houdt met uw budget."
+        },
+        {
+          "kop": "U kijkt mee van de start tot de oplevering",
+          "tekst": "U blijft van de start tot de oplevering betrokken bij het werk van onze vakmensen. Wij zijn pas tevreden als u dat ook bent."
+        }
+      ],
+      "lijst_kop": "Wat wij bouwen",
+      "lijst": [
+        "Vrijstaande woningen",
+        "Villa's",
+        "Rietgedekte woningen",
+        "Schuurwoningen",
+        "Recreatiewoningen",
+        "Bedrijfspanden"
+      ],
+      "projecten_kop": "Nieuwbouw die wij hebben opgeleverd"
+    },
+    "verbouw": {
+      "naam": "Verbouw",
+      "kort": "Een aanbouw, dakkapel, erker, nieuwe badkamer of (bij)keuken die aansluit op wat er al staat.",
+      "title": "Verbouw en aanbouw in Drenthe | Benning Bouw",
+      "description": "Aanbouw, dakkapel, erker, badkamer of (bij)keuken in Drenthe. Benning Bouw uit Echten denkt vroeg mee en bouwt passend bij uw woning of pand.",
+      "h1": "Verbouw en aanbouw van uw woning of bedrijfspand",
+      "lead": "Verbouwen of uitbreiden vraagt inzicht in planning, materiaalkeuze en afwerking. Daarom adviseren wij u graag in een vroeg stadium.",
+      "blokken": [
+        {
+          "kop": "Een aanbouw die aansluit op wat er al staat",
+          "tekst": "U krijgt een verbouwing of aanbouw die goed aansluit op uw bestaande woning of pand. Doordat wij in een vroeg stadium met u meedenken, werken wij tijdig de beste constructieve oplossing uit."
+        },
+        {
+          "kop": "Meer woonplezier en meer werkplezier",
+          "tekst": "U vergroot uw woonplezier met een dakkapel, erker, nieuwe badkamer, toilet of (bij)keuken. Voor bedrijven delen onze vakmensen het pand opnieuw in en moderniseren zij het."
+        }
+      ],
+      "lijst_kop": "Waar u aan kunt denken",
+      "lijst": [
+        "Aanbouw",
+        "Dakkapel",
+        "Erker",
+        "Badkamer",
+        "Toilet",
+        "(Bij)keuken",
+        "Herindelen van uw bedrijfspand"
+      ],
+      "voorbeeld_kop": "Echten, Oshaarseweg",
+      "voorbeeld_tekst": "Aan de Oshaarseweg in Echten bouwden wij een aanbouw aan een bestaande woning. Links het houten geraamte tijdens de bouw, rechts de aanbouw na de oplevering.",
+      "voorbeeld_links": "Tijdens de bouw",
+      "voorbeeld_rechts": "Na de oplevering",
+      "projecten_kop": "Verbouwingen die wij hebben opgeleverd"
+    },
+    "onderhoud": {
+      "naam": "Onderhoud en renovatie",
+      "kort": "Slijtage voorkomen of herstellen, een pand moderniseren of juist terugbrengen in de oorspronkelijke staat.",
+      "title": "Onderhoud en renovatie in Drenthe | Benning Bouw",
+      "description": "Benning Bouw onderhoudt en renoveert woningen, woningcomplexen, kantoren en bedrijfsgebouwen in Drenthe, ook als het pand in gebruik blijft.",
+      "h1": "Onderhoud en renovatie van woningen en bedrijfspanden",
+      "lead": "Met onderhoud voorkomt of herstelt u slijtage door invloeden van buitenaf. Dat voorkomt later veel problemen.",
+      "blokken": [
+        {
+          "kop": "Moderniseren of terug naar de oorspronkelijke staat",
+          "tekst": "Uw bestaande pand kan volgens de laatste richtlijnen worden aangepast en gemoderniseerd, waardoor de functie soms ingrijpend verandert. Ook het omgekeerde komt voor. Onze vakmensen brengen de buitenkant net zo goed weer helemaal terug in de oorspronkelijke staat."
+        },
+        {
+          "kop": "Uw pand blijft in gebruik",
+          "tekst": "Woningcomplexen, kantoren en bedrijfsgebouwen zijn tijdens onderhoud of renovatie vaak bewoond of in gebruik. Wij zijn daarin gespecialiseerd en stemmen onze aanpak af op de gebruikers van het pand."
+        }
+      ],
+      "lijst_kop": "Voor welke panden",
+      "lijst": [
+        "Woningen",
+        "Woningcomplexen",
+        "Kantoren",
+        "Bedrijfsgebouwen"
+      ],
+      "beeld_kop": "Onze vakmensen aan het werk op het dak",
+      "projecten_kop": "Projecten van Benning Bouw"
+    },
+    "utiliteitsbouw": {
+      "naam": "Utiliteitsbouw",
+      "kort": "Kantoren, bedrijfshallen en loodsen, op maat gebouwd voor uw bedrijf.",
+      "title": "Utiliteitsbouw en bedrijfspanden in Drenthe | Benning Bouw",
+      "description": "Benning Bouw uit Echten bouwt kantoren, bedrijfshallen en loodsen op maat. Wij begeleiden uw bedrijfsproject van ontwerp tot oplevering.",
+      "h1": "Utiliteitsbouw van kantoren, bedrijfshallen en loodsen",
+      "lead": "Uw kantoor, bedrijfshal of loods bouwen wij op maat. Van het ontwerp tot de oplevering begeleiden wij uw hele project.",
+      "blokken": [
+        {
+          "kop": "Direct contact met de mensen die bouwen",
+          "tekst": "Bij een kleinschalig bouwbedrijf merkt u het verschil in de samenwerking. U krijgt persoonlijke aandacht en heeft direct contact met de vakmensen die uw pand bouwen."
+        },
+        {
+          "kop": "Ons eigen pand in Echten",
+          "tekst": "Het bedrijfspand aan de Zegeringen in Echten, waar wij zelf zitten, staat bij onze projecten. U bent welkom om het te komen bekijken."
+        }
+      ],
+      "lijst_kop": "Wat wij bouwen",
+      "lijst": [
+        "Kantoren",
+        "Bedrijfshallen",
+        "Loodsen"
+      ],
+      "projecten_kop": "Bedrijfspanden die wij hebben gebouwd"
+    }
+  },
+  "projecten": {
+    "title": "Projecten | Woningen en bedrijfspanden van Benning Bouw",
+    "description": "Bekijk de woningen, verbouwingen en bedrijfspanden die Benning Bouw in Drenthe heeft gebouwd, van Ansen en Zeegse tot Hoogeveen en Zuidwolde.",
+    "label": "Projecten",
+    "h1": "Woningen en bedrijfspanden die wij hebben gebouwd",
+    "lead": "Een greep uit onze opgeleverde projecten. Klik op een project voor de hele fotoreeks.",
+    "filters": {
+      "alle": "Alle projecten",
+      "woning": "Woningen",
+      "verbouw": "Verbouw",
+      "bedrijf": "Bedrijfspanden"
+    },
+    "detail_plaats": "Plaats",
+    "detail_type": "Soort project",
+    "detail_door": "Gebouwd door",
+    "detail_fotos": "Foto's",
+    "detail_bouw_kop": "Tijdens de bouw",
+    "detail_vorige": "Vorig project",
+    "detail_volgende": "Volgend project"
+  },
+  "over": {
+    "title": "Over ons | Benning Bouw, kleinschalig bouwbedrijf in Echten",
+    "description": "Benning Bouw is een kleinschalig bouwbedrijf uit Echten. Wij werken met een bouwteam van 10 specialisten en dragen het BouwGarant-keurmerk.",
+    "label": "Over ons",
+    "h1": "Een kleinschalig bouwbedrijf uit Echten",
+    "lead": "U krijgt bij ons een bouwwerk op maat van een team dat staat voor zijn projecten. Persoonlijke aandacht en vakmanschap zorgen voor een resultaat waar u tevreden mee bent.",
+    "blokken": [
+      {
+        "kop": "Een bouwteam van 10 specialisten",
+        "tekst": "Uw project wordt van ontwerp tot bouw en nazorg gecoördineerd door een bouwteam van 10 specialisten. Ieder heeft een eigen vakgebied. Doordat wij zo werken, blijft u als opdrachtgever het hele traject nauw betrokken."
+      },
+      {
+        "kop": "Sneller bouwen met volledig inzicht",
+        "tekst": "Uw wensen staan centraal in de samenwerking tussen de specialisten, ook bij duurzaam en energiezuinig bouwen. Alles blijft voor u inzichtelijk en de bouw verloopt sneller, doordat verschillende onderdelen gelijktijdig worden uitgevoerd."
+      },
+      {
+        "kop": "Bouwend Nederland en BouwGarant",
+        "tekst": "Als opdrachtgever wilt u weten waar u aan toe bent. Daarom dragen wij het BouwGarant-keurmerk, dat u verzekert dat u krijgt wat er beloofd is en dat alles voldoet aan strenge eisen en wet- en regelgeving. Daarnaast zijn wij aangesloten bij Bouwend Nederland, de vereniging van bouw- en infrabedrijven, zodat wij op de hoogte blijven van de laatste ontwikkelingen."
+      }
+    ],
+    "team_kop": "De vakmensen van Benning Bouw"
+  }
+}
